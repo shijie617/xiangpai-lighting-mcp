@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.shijie617/xiangpai-lighting-mcp",
+  "description": "Official Remote MCP server for Zhongshan Xiangpai Lighting B2B factory: Spanish alabaster & brass lighting catalog, specs, sizing calculator & custom OEM RFQ.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.xiangpailighting.com/api/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/shijie617/xiangpai-lighting-mcp",
+    "source": "github"
+  }
+}
